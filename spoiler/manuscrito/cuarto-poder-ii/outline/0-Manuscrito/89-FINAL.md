@@ -14,7 +14,7 @@ notes:          # Editar / ir moviendo a donde proceda
                 - Lucas ha sobrevivido y a pesar de la edad y la mentira de que moriría pronto se mantiene muy bien.
                 
                 - Cuando termine manuscrito: {W:38:Pendientes (hacer al final)}---
-label:          4
+label:          3
 status:         3
 compile:        2
 setGoal:        500
